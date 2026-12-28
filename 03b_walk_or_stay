@@ -1,0 +1,7 @@
+temperature = float(input("Temperature in C: "))
+is_raining = input("Is it raining? (yes/no): ") == "yes"
+
+if temperature > 30 and not is_raining:
+    print("Good day for a walk")
+else:
+    print("Stay in")
